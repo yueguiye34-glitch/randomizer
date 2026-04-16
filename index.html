@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>隨機排序小工具</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>隨機排序小工具</h1>
+    <div class="controls">
+      <label for="count">總數量：</label>
+      <input id="count" type="number" min="1" max="500" value="6" />
+      <button id="generate">生成項目</button>
+      <button id="shuffle" disabled>隨機排序</button>
+      <button id="randColors" disabled>隨機顏色</button>
+      <button id="clear">清除</button>
+    </div>
+
+    <div id="items" class="items" aria-live="polite"></div>
+
+    <h2>排序結果</h2>
+    <div id="result" class="result" aria-live="polite"></div>
+
+    <p class="hint">說明：先輸入總數量，按「生成項目」，可為每一項輸入名稱並選擇顏色。完成後按「隨機排序」。</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
